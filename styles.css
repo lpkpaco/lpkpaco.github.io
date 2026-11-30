@@ -243,6 +243,7 @@ button.buttonnotselected {
   border-radius: 16px;
   transform-origin: center bottom;
   transition: transform 0.35s ease, opacity 0.35s ease;
+  padding: 16px;
 }
 
 .card-deck > .card.is-front {
@@ -267,12 +268,14 @@ button.buttonnotselected {
   opacity: 0;
 }
 
+
 img.collection-img {
   display: block;
   width: auto;
   height: auto;
   max-width: 100%;
-  max-height: calc(100% - 5.5rem);
+  flex: 1 1 auto;
+  min-height: 0;
   object-fit: contain;
   border-radius: 16px;
   align-self: center;
@@ -282,6 +285,7 @@ img.collection-img {
 .card-deck > .card p {
   margin: 8px 0 0;
   flex: 0 0 auto;
+  overflow-wrap: break-word;
 }
 
 @media (max-width: 640px) {
